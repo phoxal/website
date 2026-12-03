@@ -1,14 +1,14 @@
 # phoxal.com
 
-Static public website for Phoxal Framework.
+This static website introduces the Phoxal project and points visitors to [Phoxal Studio](https://studio.phoxal.com/).
+The homepage keeps the project's direction and engineering principles brief.
+Studio workflows, alpha status and downloads live on the product site.
 
-- `index.html`: North Star-led public project page
-- `styles.css` and `assets/`: presentation
+## Preview
 
-The homepage communicates Phoxal's enduring direction and principles.
-It must not become an inventory of current repositories, packages, APIs, supported backends, or implementation status.
+Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`.
+Review the page at desktop and mobile widths.
 
-The site is intentionally small while the pre-1.0 product and implementation continue to evolve.
+## Hosting
 
-Developer installation belongs to the [Cargo tool documentation](https://github.com/phoxal/cargo#installation).
-Native simulation setup belongs to the [simulator documentation](https://github.com/phoxal/simulator#readme).
+GitHub Pages serves the files on `main` at [phoxal.com](https://phoxal.com/).
