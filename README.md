@@ -1,14 +1,18 @@
-# phoxal.com
+# Phoxal website
 
-Static public website for Phoxal Framework.
+[phoxal.com](https://phoxal.com/) introduces the Phoxal Framework and its goal of building robots that improve from experience.
+Studio workflows and downloads live on the [product site](https://studio.phoxal.com/).
 
-- `index.html`: North Star-led public project page
-- `styles.css` and `assets/`: presentation
+## Preview and hosting
 
-The homepage communicates Phoxal's enduring direction and principles.
-It must not become an inventory of current repositories, packages, APIs, supported backends, or implementation status.
+From the repository root, run `python3 -m http.server 8000` and open [the local homepage](http://localhost:8000/).
+Review desktop and mobile widths.
+GitHub Pages serves the static files from `main` using the domain in [CNAME](CNAME).
 
-The site is intentionally small while the pre-1.0 product and implementation continue to evolve.
+## Visual identity
 
-Developer installation belongs to the [Cargo tool documentation](https://github.com/phoxal/cargo#installation).
-Native simulation setup belongs to the [simulator documentation](https://github.com/phoxal/simulator#readme).
+The [assets directory](assets/) owns the master Kinetic wordmark and application icon.
+Preserve the wordmark's aspect ratio and the articulated X.
+Keep the icon's graphite tile and transparent padding when generating app and favicon sizes.
+Other repositories embed their own copies so they can render independently of this site.
+The self-hosted Inter font ships with its [license](assets/inter-OFL.txt).
