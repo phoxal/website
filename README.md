@@ -1,14 +1,18 @@
-# phoxal.com
+# Phoxal website
 
-This static website introduces the Phoxal project and points visitors to [Phoxal Studio](https://studio.phoxal.com/).
-The homepage keeps the project's direction and engineering principles brief.
-Studio workflows, alpha status and downloads live on the product site.
+[phoxal.com](https://phoxal.com/) introduces the Phoxal Framework and its goal of building robots that improve from experience.
+Studio workflows and downloads live on the [product site](https://studio.phoxal.com/).
 
-## Preview
+## Preview and hosting
 
-Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`.
-Review the page at desktop and mobile widths.
+From the repository root, run `python3 -m http.server 8000` and open [the local homepage](http://localhost:8000/).
+Review desktop and mobile widths.
+GitHub Pages serves the static files from `main` using the domain in [CNAME](CNAME).
 
-## Hosting
+## Visual identity
 
-GitHub Pages serves the files on `main` at [phoxal.com](https://phoxal.com/).
+The [assets directory](assets/) owns the master Kinetic wordmark and application icon.
+Preserve the wordmark's aspect ratio and the articulated X.
+Keep the icon's graphite tile and transparent padding when generating app and favicon sizes.
+Other repositories embed their own copies so they can render independently of this site.
+The self-hosted Inter font ships with its [license](assets/inter-OFL.txt).
