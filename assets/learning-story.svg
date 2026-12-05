@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="park-grass" width="17" height="14" patternUnits="userSpaceOnUse">
+      <path d="m2 8 2-1m6 5 2-2m2-8 1 1" stroke="#667d60" stroke-width=".55" fill="none" opacity=".32"/>
+    </pattern>
+    <pattern id="park-grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M18 0H0v18" stroke="#597373" stroke-width=".65" fill="none" opacity=".3"/>
+    </pattern>
+    <path id="park-main" d="M-12 147C32 143 49 143 62 134S92 120 127 119s44-6 68-22 52-28 79-32 58-15 98-20"/>
+    <path id="park-detour" d="M59 135c17 11 29 44 66 48 32 4 54-22 90-31 31-8 55-10 73-25 16-14 20-39 42-71"/>
+    <path id="park-cross" d="M114-12c-1 35 6 62 22 86 13 19 14 29 10 46-8 35-2 53 9 70 8 12 22 24 31 44"/>
+    <g id="park-paths" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <use href="#park-main"/><use href="#park-detour"/><use href="#park-cross"/>
+    </g>
+    <path id="park-contours" d="M-8 95Q37 121 79 82T115 1M-10 84Q39 105 73 70T102 1M-8 72Q34 92 66 60T87 0M174 39q35-2 62-24 22-17 63-17m-124 50q38 0 68-24 22-17 60-19m-114 51q28-1 59-22 25-16 66-18M228 222q23-29 60-35t78-25m-118 64q14-22 44-27t73-24m-99 54q15-18 37-21t64-22" fill="none"/>
+    <g id="park-tree">
+      <path d="M-9-5c0-7 11-11 17-5 5 4 5 10 0 15-6 6-16 3-17-5Z" fill="#435c4b" opacity=".24" transform="translate(2 3)"/>
+      <path d="M-10-2C-13-10-5-15 1-13c4-3 10 1 10 6 4 4 1 11-4 12C3 9-5 8-7 4c-4-1-5-3-3-6Z" fill="#697e62" stroke="#425d4a" stroke-width=".7"/>
+      <path d="M-7-5c4-4 8-4 14-1M-4-9q2-1 4-1" fill="none" stroke="#a9b48b" stroke-width="1" stroke-linecap="round"/>
+    </g>
+    <g id="park-pond">
+      <path d="M15 184q12-19 31-18 15 0 34 19 16 17 10 27-4 9-25 12H3q-9-22 12-40Z" fill="#899b83" stroke="#70876f"/>
+      <path d="M20 190q10-16 26-15 13 0 28 17 15 17 3 22H13q-4-12 7-24Z" fill="#5f8177" stroke="#4b7168"/>
+      <path d="M19 205q21-2 37 0m-23-15q9-2 19 0m3 8q9 0 14 3" fill="none" stroke="#9cb5a2" stroke-width=".85" stroke-linecap="round"/>
+    </g>
+    <g id="park-pedestrian" stroke="#364a40" stroke-linecap="round">
+      <path d="M-4 5 7 11" stroke-width="3" opacity=".22"/>
+      <path d="M0-3v5m0-4-3 3m3-3 3 1M0 1-2 5m2-4 3 3" fill="none" stroke-width="1.25"/>
+      <circle cy="-5" r="1.8" fill="#35443f" stroke="none"/>
+    </g>
+    <g id="park-blockage">
+      <path d="m-4-5 20 16m-17-8 17 13" stroke="#5d5037" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="m-7-8 21 16 3-4L-4-12Z" fill="#dcab6e" stroke="#674f37" stroke-width=".7"/>
+      <path d="m-1-10 1 6m5-2 1 6m5-2 1 6" stroke="#6b523d" stroke-width="1.35"/>
+      <path d="m-7-8-4 9m25 7-4 9" stroke="#735d45" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <g id="park-wet">
+      <path d="M91 125q5-7 16-6l11-3q10 3 6 7t-13 3l-9 4q-12 1-11-5Zm81 41q5-7 15-8 9-3 16-1l6 3q-1 5-11 5l-10 3q-12 3-16-2Zm87-82q2-5 10-6 8-3 11 0-2 5-9 5-10 5-12 1Z" fill="#87a29a" opacity=".72"/>
+      <path d="M96 124q8 1 13-2m69 42q11-1 16-4m69-80 8-2" stroke="#edf0dc" stroke-width=".85" fill="none" opacity=".75" stroke-linecap="round"/>
+    </g>
+    <g id="park-rain" fill="none" stroke="#d7e4d7" stroke-width="1" stroke-linecap="round" opacity=".72">
+      <path d="m120 9-4 8m25 3-4 8m17 9-4 8m22-27-4 8m24 13-4 8m19-24-4 8m19 5-4 8m-88 8-4 7m76-10-4 8m-29 7-4 8"/>
+    </g>
+    <g id="park-site">
+      <path d="M0 0h360v224H0Z" fill="#9ea886"/>
+      <path d="M0 0h360v224H0Z" fill="url(#park-grass)"/>
+      <use href="#park-contours" stroke="#728465" opacity=".5"/>
+      <use href="#park-pond"/>
+      <path d="m188 72 26-12 14-1 8 11-1 12-34 11-12-5Z" fill="#6a8064" stroke="#667c60" stroke-width="1"/>
+      <path d="m239 117 18-10 17 4-5 13-22 7-10-4Z" fill="#73866a" stroke="#62775d" stroke-width="1"/>
+      <path d="m288 157 22-17 20 7-2 16-22 14-21-6Z" fill="#738768" stroke="#62775d" stroke-width="1"/>
+      <g fill="#879979" stroke="#697f67">
+        <circle cx="181" cy="125" r="7"/><circle cx="197" cy="118" r="4"/><circle cx="220" cy="115" r="5"/>
+        <circle cx="225" cy="100" r="4"/><circle cx="251" cy="98" r="5"/><circle cx="305" cy="189" r="9"/>
+      </g>
+      <use href="#park-paths" stroke="#6c7660" stroke-width="27"/>
+      <use href="#park-paths" stroke="#cac7ae" stroke-width="25"/>
+      <use href="#park-paths" stroke="#dfdbc7" stroke-width="21"/>
+      <use href="#park-paths" stroke="#f0ead4" stroke-width=".65" opacity=".66"/>
+      <path d="m127 107 3 24m3-24 3 24m3-25 3 24m3-25 3 24m3-26 3 23" stroke="#b3af95" stroke-width="1.75" opacity=".7"/>
+      <g>
+        <use href="#park-tree" x="27" y="61"/>
+        <use href="#park-tree" x="57" y="71" transform="rotate(18 57 71)"/>
+        <use href="#park-tree" x="64" y="40"/>
+        <use href="#park-tree" x="274" y="26"/>
+        <use href="#park-tree" x="303" y="22"/>
+        <use href="#park-tree" x="318" y="172"/>
+        <use href="#park-tree" x="302" y="181"/>
+        <use href="#park-tree" x="337" y="180"/>
+        <use href="#park-tree" x="212" y="198"/>
+        <use href="#park-tree" x="231" y="211"/>
+      </g>
+      <use href="#park-pedestrian" transform="translate(144 104) rotate(-23)"/>
+      <use href="#park-pedestrian" transform="translate(148 95) rotate(10)"/>
+      <use href="#park-pedestrian" transform="translate(278 107) rotate(15)"/>
+      <use href="#park-wet"/>
+      <use href="#park-blockage" transform="translate(191 99) rotate(5)"/>
+    </g>
+    <g id="park-task" fill="none" stroke="currentColor">
+      <circle r="5.4" fill="#e1ddc2" stroke-width="1.5"/>
+      <path d="m-1.6 1 .8-2.8 2.7.7-.7 2.8Z" stroke-width=".9" stroke-linejoin="round"/>
+    </g>
+    <g id="park-rover">
+      <path d="M-13 9q20-18 36-8l-1 15q-18 5-34 1Z" fill="#2c514a" opacity=".27"/>
+      <path d="M-10-8h8v4h-8zm16 0h7v4H6zm-16 13h8v4h-8zm16 0h7v4H6Z" fill="#263e3a" stroke="#1b3836" stroke-width="1"/>
+      <path d="M-8-7h14l8 3v8l-5 3H-8q-8-1-8-7t8-7Z" fill="#528c81" stroke="#254b45" stroke-width="1.4"/>
+      <path d="M-13-1q1-3 6-3h12l5 2-1 4-4 2H-7q-6-1-6-5Z" fill="#83b0a1" stroke="#4f867b" stroke-width=".85"/>
+      <path d="M-9-3h9v5h-9Zm15 0h3v5H6Z" fill="#376b62"/>
+      <path d="M12-3h5l2 3-2 3h-5Z" fill="#426c63" stroke="#27473e" stroke-width=".85"/>
+      <path d="M14-1h2m-11 5h4" stroke="#c1dcc7" stroke-width=".85" stroke-linecap="round"/>
+    </g>
+    <g id="park-tasks">
+      <use href="#park-task" x="112" y="116"/><use href="#park-task" x="230" y="82"/><use href="#park-task" x="277" y="65"/>
+      <use href="#park-task" x="313" y="57"/><use href="#park-task" x="127" y="182"/><use href="#park-task" x="241" y="145"/>
+    </g>
+  </defs>
+
+  <symbol id="record" viewBox="0 0 360 224">
+    <use href="#park-site"/>
+    <use href="#park-main" fill="none" stroke="#907246" stroke-width="1.85" stroke-dasharray="3 5.5"/>
+    <path d="M5 145c29-2 45-4 59-13 21-12 39-12 65-13s33-7 41-11" fill="none" stroke="#2e6a62" stroke-width="2.65" stroke-linecap="round"/>
+    <use href="#park-tasks" color="#8b7552"/>
+    <use href="#park-task" x="112" y="116" color="#32665c"/>
+    <use href="#park-rover" transform="translate(160 115) rotate(-24)"/>
+    <circle cx="190" cy="102" r="19" fill="none" stroke="#a77542" stroke-width="1.3" stroke-dasharray="3 3"/>
+    <path d="M173 89h-5v7m37 15v6h-6" fill="none" stroke="#90613c" stroke-width="1.1" stroke-linecap="round"/>
+    <use href="#park-rain"/>
+  </symbol>
+
+  <symbol id="evaluate" viewBox="0 0 360 224">
+    <path d="M0 0h360v224H0Z" fill="#192d30"/>
+    <rect x="11" y="12" width="338" height="200" rx="6" fill="#213b3d" stroke="#67827f" stroke-width=".9"/>
+    <path d="M11 33h338" stroke="#67827f" stroke-width=".85"/>
+    <path d="M20 40h320v164H20Z" fill="url(#park-grid)"/>
+    <g fill="#87a4a0">
+      <circle cx="23" cy="23" r="1.9"/><circle cx="31" cy="23" r="1.9"/><circle cx="39" cy="23" r="1.9"/>
+    </g>
+    <g transform="translate(27 43) scale(.73 .68)">
+      <use href="#park-contours" stroke="#577973" opacity=".6"/>
+      <use href="#park-paths" stroke="#557775" stroke-width="23" opacity=".46"/>
+      <use href="#park-paths" stroke="#779795" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <use href="#park-main" fill="none" stroke="#d9a871" stroke-width="3.1" stroke-dasharray="5 6" opacity=".9"/>
+      <use href="#park-detour" fill="none" stroke="#72ded3" stroke-width="4" stroke-linecap="round"/>
+      <use href="#park-wet" opacity=".56"/>
+      <use href="#park-tasks" color="#4d937f"/>
+      <use href="#park-blockage" transform="translate(191 99) rotate(5)"/>
+      <use href="#park-rover" transform="translate(100 177) rotate(15)"/>
+    </g>
+    <g fill="#1e3437" stroke="#638985" stroke-width=".9">
+      <rect x="296" y="50" width="30" height="42" rx="3"/>
+      <rect x="296" y="100" width="30" height="42" rx="3"/>
+      <rect x="296" y="150" width="30" height="42" rx="3"/>
+    </g>
+    <path d="m305 61-4 8m9-7-4 9m10-8-4 8m-7 5q7-3 13 0" fill="none" stroke="#93b9b0" stroke-width="1.05" stroke-linecap="round"/>
+    <use href="#park-pedestrian" transform="translate(307 122) scale(1.2)" opacity=".8"/>
+    <path d="M303 129q9 6 16-1m-15-17 12-3" stroke="#8fb9ad" fill="none" stroke-width=".85" stroke-linecap="round" stroke-dasharray="2 2"/>
+    <use href="#park-blockage" transform="translate(307 171) scale(.67)"/>
+  </symbol>
+
+  <symbol id="retest" viewBox="0 0 360 224">
+    <use href="#park-site"/>
+    <use href="#park-main" fill="none" stroke="#8d7f63" stroke-width="1.35" stroke-dasharray="2.5 5.5"/>
+    <path d="M5 145q42-3 54-10c17 11 29 44 66 48 32 4 54-22 90-31 31-8 55-10 73-25 16-14 20-39 42-71" fill="none" stroke="#e0e7ca" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/>
+    <path d="M5 145q42-3 54-10c17 11 29 44 66 48 32 4 54-22 90-31 31-8 55-10 73-25 16-14 20-39 42-71" fill="none" stroke="#2d786b" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M328 55q-35 7-60 12t-40 13" fill="none" stroke="#4b8271" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <use href="#park-tasks" color="#32695e"/>
+    <use href="#park-rover" transform="translate(256 145) rotate(-14)"/>
+    <path d="m318 64 12-10-13 2" fill="none" stroke="#32695e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <use href="#park-rain" opacity=".7"/>
+  </symbol>
+</svg>

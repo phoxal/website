@@ -1,7 +1,8 @@
 # Phoxal website
 
-[phoxal.com](https://phoxal.com/) presents Phoxal’s open robotics ecosystem, its North Star and the ambition to build a first robot for cleaning pavements.
-Studio workflows and downloads live on the [product site](https://studio.phoxal.com/).
+[phoxal.com](https://phoxal.com/) introduces Phoxal’s vision for robots that adapt to changing environments and improve through experience, with outdoor litter collection as its first application.
+Investors and strategic partners are the primary audience.
+Developer workflows and downloads live on the [Studio product site](https://studio.phoxal.com/).
 
 ## Preview and hosting
 
