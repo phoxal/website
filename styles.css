@@ -125,11 +125,11 @@ img, svg { display: block; max-width: 100%; }
   gap: 1.5rem 2rem; padding: 0; margin: 2rem 0 0; list-style: none;
 }
 .contributions li { border-top: 1px solid var(--interactive-border); padding-top: 1rem; }
+.contributions svg { width: 2rem; height: 2rem; margin-bottom: 0.75rem; color: var(--brand); }
 .contributions p { margin-top: 0.5rem; max-width: 40ch; font-size: 1rem; }
 
 .studio { background: var(--surface); }
 .studio .text-link { margin-top: 0.625rem; }
-.studio__workflow svg { width: 2rem; height: 2rem; margin-bottom: 0.75rem; color: var(--brand); }
 
 .contact { background: #142224; }
 .contact__copy h3 { margin-bottom: 0.625rem; }
