@@ -74,30 +74,44 @@
     <main id="main" tabindex="-1">
       <section class="hero" aria-labelledby="hero-title">
         <div class="content-width hero__inner">
-          <h1 id="hero-title">Build robots that get better with experience</h1>
-          <div class="hero__support">
+          <div class="hero__copy">
+            <h1 id="hero-title">Build robots that get better with experience</h1>
             <p class="hero__definition">
-              We’re building an open robotics ecosystem for people who design, program and work with robots.
-              The idea is to assemble robots from models of real hardware, try ideas in realistic simulations and build on behaviours shared by the community.
+              We’re building an open robotics ecosystem for trying ideas in realistic simulations, using models of real hardware and behaviours shared by the community.
             </p>
             <div class="hero__actions">
               <a class="button button--primary" href="#first-robot">Our first robot</a>
               <a class="button button--secondary" href="#studio">Explore Studio</a>
             </div>
           </div>
+          <img
+            class="hero__image"
+            src="assets/robotics-ecosystem.svg"
+            width="560"
+            height="420"
+            alt=""
+            fetchpriority="high"
+          >
         </div>
       </section>
 
       <section id="first-robot" class="first-robot section" aria-labelledby="first-robot-title">
         <div class="content-width section-split">
-          <h2 id="first-robot-title">A robot for cleaning pavements</h2>
           <div class="section-copy">
-            <p>This is the first robot we want to build with Phoxal Studio.</p>
+            <h2 id="first-robot-title">A robot for cleaning pavements</h2>
             <p>
-              We want to take a cleaning task from a simulated pavement to a physical robot and see how closely the results agree.
-              What we learn should improve the robot and give the next project components, behaviours and tests it can build on.
+              This is the first robot we want to build with Studio.
+              Our goal is to take a cleaning task from simulation to hardware and share the components, behaviours and tests the next robot can build on.
             </p>
           </div>
+          <img
+            class="pavement-graphic"
+            src="assets/pavement-pattern.svg"
+            width="520"
+            height="248"
+            alt=""
+            decoding="async"
+          >
         </div>
       </section>
 
@@ -105,25 +119,28 @@
         <div class="content-width">
           <h2 id="ecosystem-title" class="section-heading">One workflow, many robots</h2>
           <p class="section-intro">
-            Learn one set of concepts for working with components, behaviours and tests, then use them across projects.
+            Learn one workflow for components, behaviours and tests, then use it across projects.
           </p>
           <ul class="workflow-list" role="list">
             <li>
-              <h3>Model how hardware behaves</h3>
-              <p>We want Library components to capture how real parts move, sense and respond, with clear assumptions and measurements where available.</p>
+              <svg class="workflow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/workflow-icons.svg#component"></use></svg>
+              <h3>Model real hardware</h3>
+              <p>Capture how parts move, sense and respond, with assumptions that people can inspect.</p>
             </li>
             <li>
-              <h3>Explore a world you can interact with</h3>
-              <p>Place a robot in a scene, change the conditions and see what happens. Turn the discoveries that matter into tests you can run again.</p>
+              <svg class="workflow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/workflow-icons.svg#simulation"></use></svg>
+              <h3>Experiment in simulation</h3>
+              <p>Place a robot in a scene, explore what happens and turn what you learn into a repeatable test.</p>
             </li>
             <li>
-              <h3>Build on shared behaviours</h3>
-              <p>Our goal is for the community to create much of the reusable intelligence, from code that controls a motor to models that interpret what a robot sees.</p>
+              <svg class="workflow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/workflow-icons.svg#behaviour"></use></svg>
+              <h3>Reuse community behaviours</h3>
+              <p>Build on shared code and models for common tasks, and write the logic that makes your robot different.</p>
             </li>
           </ul>
           <p class="ai-note">
-            We’re designing Phoxal so AI can help people create and revise designs, behaviours and tests.
-            A behaviour backed by an AI model should use the same interfaces and go through the same evaluation as one written in code.
+            We’re designing Phoxal so AI can help people create and test projects.
+            AI-backed behaviours should use the same interfaces and pass the same checks as behaviours written in code.
           </p>
         </div>
       </section>
@@ -136,16 +153,19 @@
           </p>
           <ol class="workflow-list" role="list" aria-label="From experience to improvement">
             <li>
+              <svg class="workflow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/workflow-icons.svg#observe"></use></svg>
               <h3>Observe in the field</h3>
-              <p>Record what the robot sensed, decided and did, along with its configuration and operating conditions.</p>
+              <p>Record what the robot sensed, decided and did, and under what conditions.</p>
             </li>
             <li>
-              <h3>Evaluate the next change</h3>
-              <p>Use what happened to improve the design, calibration, model or behaviour. Check the change in repeatable simulations and on the target hardware under relevant conditions.</p>
+              <svg class="workflow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/workflow-icons.svg#evaluate"></use></svg>
+              <h3>Test the next change</h3>
+              <p>Evaluate improvements in repeatable simulations and on the target hardware.</p>
             </li>
             <li>
+              <svg class="workflow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/workflow-icons.svg#approval"></use></svg>
               <h3>Deploy with human approval</h3>
-              <p>People decide what can run and under what limits. They can stop the robot or restore known behaviour, and use the next run to learn more.</p>
+              <p>People decide what can run, under which limits and how to restore known behaviour.</p>
             </li>
           </ol>
         </div>
@@ -156,8 +176,8 @@
           <h2 id="studio-title">Phoxal Studio</h2>
           <div class="section-copy">
             <p>
-              Studio is our first tool.
-              In the current alpha, you can assemble a robot from reusable parts, explore how it behaves in simulation and run repeatable tests as your design changes.
+              Assemble a robot, explore it in simulation and run repeatable tests.
+              Studio is our first tool and is currently in alpha.
             </p>
             <a class="studio-link" href="https://studio.phoxal.com/">
               Visit the Studio website
