@@ -1,6 +1,6 @@
 # Phoxal website
 
-[phoxal.com](https://phoxal.com/) introduces the Phoxal Framework and its goal of building robots that improve from experience.
+[phoxal.com](https://phoxal.com/) presents Phoxal’s open robotics ecosystem, its North Star and the ambition to build a first robot for cleaning pavements.
 Studio workflows and downloads live on the [product site](https://studio.phoxal.com/).
 
 ## Preview and hosting

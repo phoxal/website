@@ -1,20 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Phoxal is an open-source robotics project working to show how robots can improve from real-world experience while people stay in control."
+      content="Phoxal is building an open robotics ecosystem for realistic simulation and reusable behaviours. Studio is our first tool and a pavement-cleaning robot is our first goal."
     >
     <meta name="theme-color" content="#11181b">
 
     <link rel="canonical" href="https://phoxal.com/">
 
-    <meta property="og:title" content="Phoxal | Robots that improve from experience">
+    <meta property="og:title" content="Phoxal | An open robotics ecosystem">
     <meta
       property="og:description"
-      content="Phoxal is an open-source robotics project working to show how robots can improve from real-world experience while people stay in control."
+      content="Phoxal is building an open robotics ecosystem for realistic simulation and reusable behaviours. Studio is our first tool and a pavement-cleaning robot is our first goal."
     >
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://phoxal.com/">
@@ -29,10 +29,10 @@
     >
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Phoxal | Robots that improve from experience">
+    <meta name="twitter:title" content="Phoxal | An open robotics ecosystem">
     <meta
       name="twitter:description"
-      content="Phoxal is an open-source robotics project working to show how robots can improve from real-world experience while people stay in control."
+      content="Phoxal is building an open robotics ecosystem for realistic simulation and reusable behaviours. Studio is our first tool and a pavement-cleaning robot is our first goal."
     >
     <meta name="twitter:image" content="https://phoxal.com/assets/phoxal-social-kinetic.png">
     <meta
@@ -40,7 +40,7 @@
       content="PHOXAL Kinetic wordmark with an articulated teal X."
     >
 
-    <title>Phoxal | Robots that improve from experience</title>
+    <title>Phoxal | An open robotics ecosystem</title>
 
     <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
@@ -64,8 +64,8 @@
 
         <nav class="primary-nav" aria-label="Primary navigation">
           <a href="#north-star">North Star</a>
-          <a href="#principles">Principles</a>
-          <a href="https://studio.phoxal.com/">Studio</a>
+          <a href="#first-robot">First robot</a>
+          <a href="#studio">Studio</a>
           <a href="https://github.com/phoxal">GitHub</a>
         </nav>
       </div>
@@ -74,73 +74,96 @@
     <main id="main" tabindex="-1">
       <section class="hero" aria-labelledby="hero-title">
         <div class="content-width hero__inner">
-          <h1 id="hero-title">Build robots that improve from experience</h1>
+          <h1 id="hero-title">Build robots that get better with experience</h1>
           <div class="hero__support">
             <p class="hero__definition">
-              Phoxal is an open-source project working to demonstrate that robots can become more capable throughout their operating lives while people stay in control.
+              We’re building an open robotics ecosystem for people who design, program and work with robots.
+              The idea is to assemble robots from models of real hardware, try ideas in realistic simulations and build on behaviours shared by the community.
             </p>
-            <a class="button button--primary" href="#north-star">Read the North Star</a>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#first-robot">Our first robot</a>
+              <a class="button button--secondary" href="#studio">Explore Studio</a>
+            </div>
           </div>
+        </div>
+      </section>
+
+      <section id="first-robot" class="first-robot section" aria-labelledby="first-robot-title">
+        <div class="content-width section-split">
+          <h2 id="first-robot-title">A robot for cleaning pavements</h2>
+          <div class="section-copy">
+            <p>This is the first robot we want to build with Phoxal Studio.</p>
+            <p>
+              We want to take a cleaning task from a simulated pavement to a physical robot and see how closely the results agree.
+              What we learn should improve the robot and give the next project components, behaviours and tests it can build on.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="ecosystem" class="section" aria-labelledby="ecosystem-title">
+        <div class="content-width">
+          <h2 id="ecosystem-title" class="section-heading">One workflow, many robots</h2>
+          <p class="section-intro">
+            Learn one set of concepts for working with components, behaviours and tests, then use them across projects.
+          </p>
+          <ul class="workflow-list" role="list">
+            <li>
+              <h3>Model how hardware behaves</h3>
+              <p>We want Library components to capture how real parts move, sense and respond, with clear assumptions and measurements where available.</p>
+            </li>
+            <li>
+              <h3>Explore a world you can interact with</h3>
+              <p>Place a robot in a scene, change the conditions and see what happens. Turn the discoveries that matter into tests you can run again.</p>
+            </li>
+            <li>
+              <h3>Build on shared behaviours</h3>
+              <p>Our goal is for the community to create much of the reusable intelligence, from code that controls a motor to models that interpret what a robot sees.</p>
+            </li>
+          </ul>
+          <p class="ai-note">
+            We’re designing Phoxal so AI can help people create and revise designs, behaviours and tests.
+            A behaviour backed by an AI model should use the same interfaces and go through the same evaluation as one written in code.
+          </p>
         </div>
       </section>
 
       <section id="north-star" class="north-star section" aria-labelledby="north-star-title">
         <div class="content-width">
           <h2 id="north-star-title" class="section-heading">The North Star</h2>
-          <p class="north-star__statement">
-            Let robots improve from experience while preserving human authority, predictable behavior, and the ability to understand, evaluate, and reverse change.
+          <p class="north-star__statement section-intro">
+            Let robots improve from experience while preserving human authority, predictable behaviour and the ability to understand, evaluate and reverse change.
           </p>
-          <ol class="learning-loop" role="list" aria-label="From experience to improvement">
+          <ol class="workflow-list" role="list" aria-label="From experience to improvement">
             <li>
               <h3>Observe in the field</h3>
-              <p>Record what the robot sensed, decided, and did, along with its configuration and operating conditions.</p>
+              <p>Record what the robot sensed, decided and did, along with its configuration and operating conditions.</p>
             </li>
             <li>
               <h3>Evaluate the next change</h3>
-              <p>Use that evidence to improve a design, calibration, model, or behavior. Run repeatable simulations and test on hardware where the robot will operate.</p>
+              <p>Use what happened to improve the design, calibration, model or behaviour. Check the change in repeatable simulations and on the target hardware under relevant conditions.</p>
             </li>
             <li>
               <h3>Deploy with human approval</h3>
-              <p>People review the results, decide what can run and under which limits, and keep a way to restore known behavior. The next run yields new evidence.</p>
+              <p>People decide what can run and under what limits. They can stop the robot or restore known behaviour, and use the next run to learn more.</p>
             </li>
           </ol>
         </div>
       </section>
 
-      <section id="principles" class="section" aria-labelledby="principles-title">
-        <div class="content-width">
-          <h2 id="principles-title" class="section-heading">Principles</h2>
-          <div class="principle-list">
-            <article class="principle">
-              <h3>Explicit human authority</h3>
-              <p>People can inspect, constrain, and stop the robot, and decide which changes can run.</p>
-            </article>
-            <article class="principle">
-              <h3>Traceable evidence</h3>
-              <p>Engineers can trace observations, decisions, and outcomes to their source, conditions, and configuration, including when a run fails.</p>
-            </article>
-            <article class="principle">
-              <h3>Interoperability</h3>
-              <p>Clear interfaces let engineers combine independently developed capabilities and understand what changes when they replace a part.</p>
-            </article>
-            <article class="principle">
-              <h3>Dependable operation</h3>
-              <p>Robots should be dependable from their first deployment and stay understandable and maintainable as they gain capabilities.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
       <section id="studio" class="section" aria-labelledby="studio-title">
-        <div class="content-width">
-          <h2 id="studio-title" class="section-heading">Phoxal Studio</h2>
-          <p class="studio-description">
-            Studio is one piece of that effort. It brings robot design, development, simulation, and testing into one desktop workbench so engineers can evaluate changes against repeatable scenarios.
-          </p>
-          <a class="studio-link" href="https://studio.phoxal.com/">
-            Explore Phoxal Studio
-            <span aria-hidden="true">↗</span>
-          </a>
+        <div class="content-width section-split">
+          <h2 id="studio-title">Phoxal Studio</h2>
+          <div class="section-copy">
+            <p>
+              Studio is our first tool.
+              In the current alpha, you can assemble a robot from reusable parts, explore how it behaves in simulation and run repeatable tests as your design changes.
+            </p>
+            <a class="studio-link" href="https://studio.phoxal.com/">
+              Visit the Studio website
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
       </section>
     </main>
