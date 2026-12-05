@@ -33,4 +33,13 @@
     <path d="M12 2.75c2.32 1.5 5.13 2.37 8 2.75v5.75c0 4.53-2.76 7.8-8 10-5.24-2.2-8-5.47-8-10V5.5c2.87-.38 5.68-1.25 8-2.75Z"/>
     <path d="m8.5 12 2.25 2.25 4.75-4.75"/>
   </symbol>
+
+  <symbol id="learning" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="6" width="12" height="12" rx="2"/>
+    <path d="M9 6V3m6 3V3m-6 18v-3m6 3v-3M6 9H3m3 6H3m18-6h-3m3 6h-3M9 14l2-2 2 1 2-3"/>
+  </symbol>
+
+  <symbol id="repeat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19.5 9.5a8 8 0 0 0-13.2-3L4 9m0 0V4m0 5h5m-4.5 5.5a8 8 0 0 0 13.2 3L20 15m0 0v5m0-5h-5"/>
+  </symbol>
 </svg>
