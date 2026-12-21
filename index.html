@@ -1,237 +1,234 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Phoxal is building the infrastructure for robots to adapt to changing environments and improve through experience in the real world.">
-    <meta name="theme-color" content="#11181b">
-    <link rel="canonical" href="https://phoxal.com/">
-
-    <meta property="og:title" content="Phoxal | Robots that learn from the real world">
-    <meta property="og:description" content="Phoxal is building the infrastructure for robots to adapt to changing environments and improve through experience in the real world.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://phoxal.com/">
-    <meta property="og:site_name" content="Phoxal">
-    <meta property="og:locale" content="en_GB">
-    <meta property="og:image" content="https://phoxal.com/assets/phoxal-social-learning.jpg">
-    <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Phoxal. Robots that learn from the real world. An exploded assembly shows a hand-drawn chassis with a reusable camera and wheel drives.">
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Phoxal | Robots that learn from the real world">
-    <meta name="twitter:description" content="Phoxal is building the infrastructure for robots to adapt to changing environments and improve through experience in the real world.">
-    <meta name="twitter:image" content="https://phoxal.com/assets/phoxal-social-learning.jpg">
-    <meta name="twitter:image:alt" content="Phoxal. Robots that learn from the real world. An exploded assembly shows a hand-drawn chassis with a reusable camera and wheel drives.">
-
-    <title>Phoxal | Robots that learn from the real world</title>
-    <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
-    <link rel="preload" href="assets/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f8fc" />
+    <title>Phoxal | One brain. One continuous life.</title>
+    <meta
+      name="description"
+      content="Build robots that are not programmed for a purpose, but educated for a purpose."
+    />
+    <meta property="og:title" content="Phoxal | One brain. One continuous life." />
+    <meta
+      property="og:description"
+      content="Build robots that are not programmed for a purpose, but educated for a purpose."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://phoxal.com/" />
+    <meta property="og:site_name" content="Phoxal" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:image" content="https://phoxal.com/assets/phoxal-icon.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1254" />
+    <meta property="og:image:height" content="1254" />
+    <meta property="og:image:alt" content="The Phoxal symbol" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Phoxal | One brain. One continuous life." />
+    <meta
+      name="twitter:description"
+      content="Build robots that are not programmed for a purpose, but educated for a purpose."
+    />
+    <meta name="twitter:image" content="https://phoxal.com/assets/phoxal-icon.png" />
+    <meta name="twitter:image:alt" content="The Phoxal symbol" />
+    <link rel="canonical" href="https://phoxal.com/" />
+    <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180" />
+    <link rel="preload" href="assets/inter-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="continuum.css" />
+    <noscript>
+      <style>
+        .motion,
+        .controls,
+        .sculpture,
+        .ribbon {
+          display: none;
+        }
+        .vision article {
+          width: 100%;
+        }
+      </style>
+    </noscript>
   </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="content-width site-header__inner">
-        <a class="brand" href="/" aria-label="Phoxal home">
-          <img src="assets/phoxal-wordmark.png" width="2172" height="724" alt="">
-        </a>
-        <nav class="primary-nav" aria-label="Primary navigation">
-          <a href="#vision">Vision</a>
-          <a href="#first-robot">First application</a>
-          <a href="#studio">Studio</a>
-          <a class="nav-contact" href="#contact">Talk to Phoxal</a>
-        </nav>
-      </div>
-    </header>
-
-    <main id="main" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="content-width hero__grid">
-          <div class="hero__copy">
-            <h1 id="hero-title">Robots that learn from the real world.</h1>
-            <p class="hero__intro">
-              Phoxal is building infrastructure for robots to carry out complex missions in uncontrolled environments.
-              Our goal is for them to adapt as conditions change, learn from their work and become more capable over time.
-            </p>
-            <div class="actions">
-              <a class="button button--primary" href="#contact">Talk to Phoxal</a>
-              <a class="button button--secondary" href="#first-robot">See our first application</a>
-            </div>
-          </div>
-          <img
-            class="hero__sketch"
-            src="assets/robotics-sketch.svg"
-            width="720"
-            height="480"
-            alt="A hand-drawn chassis with a library camera above its mounting holes and two reusable wheel drives aligned with side sockets."
-            fetchpriority="high"
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header id="continuum" class="wrap">
+      <a class="brand" href="#top" aria-label="Phoxal home">
+        <img src="assets/phoxal-wordmark-720.png" width="720" height="240" alt="Phoxal" />
+      </a>
+      <nav aria-label="Main">
+        <a class="research-link" href="#research">
+          Research
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
           >
-        </div>
-      </section>
-
-      <section id="vision" class="section opportunity" aria-labelledby="vision-title">
-        <div class="content-width editorial-grid">
-          <h2 id="vision-title">Conditions can change mid-mission.</h2>
-          <div class="prose">
-            <p>Outdoors, a robot may have to deal with a blocked route, poorer visibility or people moving through the same space. It needs to decide when to replan, when to wait and when to ask for help.</p>
-            <p>We want every run to inform the next one. Phoxal connects experience in the field with simulation and evaluation, so teams can test what they learn and decide which improvements to put back into service.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="north-star" class="section learning" aria-labelledby="learning-title">
-        <div class="content-width">
-          <div class="editorial-grid learning__intro">
-            <div>
-              <p class="section-label">The North Star</p>
-              <h2 id="learning-title">Learn to handle the whole mission.</h2>
+            <path d="M12 3v18m-8-8 8 8 8-8" />
+          </svg>
+        </a>
+        <button class="motion" aria-label="Pause motion" title="Pause motion">
+          <svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true" fill="currentColor">
+            <path class="stop" d="M5 4h3v12H5zm7 0h3v12h-3z" />
+            <path class="start" d="M6 3l11 7-11 7z" />
+          </svg>
+        </button>
+        <a class="contact" aria-label="Get in touch" href="mailto:info@phoxal.com">
+          <span>Get in touch</span>
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M6 5h13v13" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="vision wrap" aria-label="The Phoxal vision" aria-roledescription="carousel">
+        <div class="page" aria-live="polite" aria-atomic="true">
+          <article>
+            <div class="tag">
+              <span></span>
+              <span id="label">Our North Star</span>
             </div>
-            <div class="prose">
-              <p>Imagine asking a robot to clear litter along a park loop. A closure cuts off its usual route, rain changes the grip, and the next crossing is busy. The job still matters, even when the plan has to change.</p>
+            <h1>
+              One brain.
+              <br />
+              One continuous
+              <br />
+              <em>life.</em>
+            </h1>
+            <p>
+              <strong>
+                Build robots that are not programmed for a purpose, but educated for a purpose.
+              </strong>
+              <span>What we teach them is only the beginning of what they can learn.</span>
+            </p>
+          </article>
+          <div class="sculpture"><canvas aria-hidden="true"></canvas></div>
+        </div>
+        <div class="controls" data-page="Purpose">
+          <div class="chapters" role="group" aria-label="Explore the Phoxal vision">
+            <button aria-pressed="true" aria-label="01 Purpose">
+              <span>01</span>
+              <span class="name">Purpose</span>
+            </button>
+            <button aria-pressed="false" aria-label="02 Experience">
+              <span>02</span>
+              <span class="name">Experience</span>
+            </button>
+            <button aria-pressed="false" aria-label="03 Sleep">
+              <span>03</span>
+              <span class="name">Sleep</span>
+            </button>
+            <button aria-pressed="false" aria-label="04 Curiosity">
+              <span>04</span>
+              <span class="name">Curiosity</span>
+            </button>
+            <button aria-pressed="false" aria-label="05 Self-education">
+              <span>05</span>
+              <span class="name">Self-education</span>
+            </button>
+          </div>
+          <div class="arrows">
+            <button aria-label="Previous idea">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                aria-hidden="true"
+              >
+                <path d="M12 2v19M4 13l8 8 8-8" />
+              </svg>
+            </button>
+            <button aria-label="Next idea">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                aria-hidden="true"
+              >
+                <path d="M12 2v19M4 13l8 8 8-8" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="research" aria-labelledby="question">
+        <div class="research-layout wrap">
+          <div class="research-heading">
+            <div class="tag">
+              <span></span>
+              Research in progress
             </div>
+            <h2 id="question">
+              Can a robot learn
+              <br />
+              <em>without forgetting?</em>
+            </h2>
+            <div class="ribbon" aria-hidden="true"><canvas></canvas></div>
           </div>
-
-          <ol class="learning__panels" role="list">
-            <li>
-              <svg viewBox="0 0 360 224" aria-hidden="true" focusable="false"><use href="assets/learning-story.svg#record"></use></svg>
-              <div class="learning__copy">
-                <h3>Record the interrupted run</h3>
-                <p>The robot pauses at the closure. Its record captures the wet paving, the busy crossing and which parts of the route still need attention.</p>
-              </div>
-            </li>
-            <li>
-              <svg viewBox="0 0 360 224" aria-hidden="true" focusable="false"><use href="assets/learning-story.svg#evaluate"></use></svg>
-              <div class="learning__copy">
-                <h3>Learn from different runs</h3>
-                <p>Use experience from many runs to refine the AI models the robot uses to perceive its surroundings and plan. Test detours, changes in grip and people moving through the scene in simulation.</p>
-              </div>
-            </li>
-            <li>
-              <svg viewBox="0 0 360 224" aria-hidden="true" focusable="false"><use href="assets/learning-story.svg#retest"></use></svg>
-              <div class="learning__copy">
-                <h3>Retest the whole mission</h3>
-                <p>After evaluation and human approval, take the updated robot back into the field. Compare route coverage, collections and how often the robot still needs help.</p>
-              </div>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section id="first-robot" class="section mission" aria-labelledby="mission-title">
-        <div class="content-width editorial-grid">
-          <div>
-            <p class="section-label">First application</p>
-            <h2 id="mission-title">Cleaner public spaces.</h2>
-          </div>
-          <div class="prose">
-            <p>Our first mission is to collect bottles, wrappers and plastic bags from defined outdoor areas, starting with paved paths. Phoxal intends to deploy and manage the robots, working with site partners to define useful tasks and suitable trial conditions.</p>
-            <p>Collection gives us a practical way to test the bigger idea. We can see which objects the robot finds, which it collects and when a person needs to intervene. Those observations will tell us where to improve and what to measure on the next run.</p>
-            <p>Cleaner paths are the result we’re aiming for. What gets collected and what still needs attention will tell us how much of the job the robot can take on.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section infrastructure" aria-labelledby="infrastructure-title">
-        <div class="content-width">
-          <div class="editorial-grid">
-            <h2 id="infrastructure-title">Build experience into the next generation.</h2>
-            <div class="prose">
-              <p>A camera model can be reused in a drone or on a robotic arm. Tests and proven improvements can also carry forward to new deployments where they fit the task, hardware and conditions.</p>
+          <div class="research-copy">
+            <p>
+              We’ve built a prototype around a single recurrent neural network inspired by
+              <strong>JEPA</strong>
+              (Joint-Embedding Predictive Architecture).
+            </p>
+            <div class="publication">
+              <p class="release">We’re preparing our research software for public release.</p>
+              <p>
+                We plan to share most of our findings in research papers or on GitHub, with code and
+                experimental protocols so others can reproduce the results.
+              </p>
             </div>
-          </div>
-          <ul class="contributions" role="list">
-            <li>
-              <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="4" width="8" height="8" rx="1.5"/>
-                <path d="M11 8h7a5 5 0 0 1 5 5v4"/>
-                <circle cx="23" cy="23" r="6"/>
-                <path d="m20.5 23 1.7 1.7 3.3-3.4"/>
-              </svg>
-              <h3>One engineering workflow</h3>
-              <p>Carry the same application interfaces from design through simulation and evaluation.</p>
-            </li>
-            <li>
-              <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 3.5h12l6 6v19H7zM19 3.5v6h6"/>
-                <path d="M10 17h3l2-4 3 8 2-4h2M11 24h7"/>
-              </svg>
-              <h3>Evidence that stays useful</h3>
-              <p>Keep observations and results tied to the conditions and version that produced them.</p>
-            </li>
-            <li>
-              <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 11a11.5 11.5 0 1 1-.5 9M5 5v6h6"/>
-                <path d="m11 16 3.5 3.5L21 13"/>
-              </svg>
-              <h3>Controlled improvement</h3>
-              <p>Compare new models, calibrations or designs before deployment and retain a way to recover.</p>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="progress" class="section studio" aria-labelledby="studio">
-        <div class="content-width">
-          <div class="editorial-grid">
-            <h2 id="studio">Studio is where the work begins.</h2>
-            <div class="prose">
-              <p>Phoxal Studio is the engineering workbench for building robots, exploring how they behave in simulation and checking how they respond when conditions change.</p>
-              <a class="text-link" href="https://studio.phoxal.com/">Explore Studio <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-          <ul class="contributions" role="list">
-            <li>
-              <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="m16 3 12 7-12 7-12-7 12-7Zm12 7v12l-12 7-12-7V10m12 7v12M10 6.5l12 7"/>
-              </svg>
-              <h3>Assemble the robot</h3>
-              <p>Bring hardware models and behaviours together in one system.</p>
-            </li>
-            <li>
-              <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 11V5h6m10 0h6v6m0 10v6h-6m-10 0H5v-6m0 1 7-8 5 5 4-5 6 8M23 10h.01"/>
-                <circle cx="23" cy="10" r="2"/>
-              </svg>
-              <h3>Explore changing conditions</h3>
-              <p>Try new scenes, surfaces and obstacles in simulation.</p>
-            </li>
-            <li>
-              <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M8 5h16a2 2 0 0 1 2 2v20H6V7a2 2 0 0 1 2-2Zm3 8 2 2 4-4m-6 10 2 2 4-4m3-6h2m-2 8h2"/>
-              </svg>
-              <h3>Run repeatable tests</h3>
-              <p>Capture an outcome as a test you can run again after a change.</p>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="contact" class="section contact" aria-labelledby="contact-title">
-        <div class="content-width editorial-grid">
-          <h2 id="contact-title">Talk to Phoxal.</h2>
-          <div class="prose contact__copy">
-            <h3>Investors and strategic partners</h3>
-            <p>Let’s talk about the infrastructure we’re building, how it can grow beyond the first robot and what the next demonstration needs to prove.</p>
-            <a class="button button--primary" href="mailto:info@phoxal.com?subject=Phoxal%20investment%20and%20partnerships">Get in touch</a>
           </div>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <div class="content-width site-footer__inner">
-        <a class="brand" href="/" aria-label="Phoxal home">
-          <img src="assets/phoxal-wordmark.png" width="2172" height="724" alt="">
-        </a>
-        <nav aria-label="Footer links">
-          <a href="https://studio.phoxal.com/">Studio</a>
-          <a href="https://github.com/phoxal">GitHub</a>
-          <a href="mailto:info@phoxal.com">info@phoxal.com</a>
-        </nav>
-      </div>
+    <footer class="wrap">
+      <a href="mailto:info@phoxal.com">
+        info@phoxal.com
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          aria-hidden="true"
+        >
+          <path d="M5 19 19 5M6 5h13v13" />
+        </svg>
+      </a>
+      <a href="#top">
+        Back to top
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          aria-hidden="true"
+        >
+          <path d="M12 21V3m-8 8 8-8 8 8" />
+        </svg>
+      </a>
     </footer>
+    <script src="motion.js"></script>
+    <script src="sculpture.js"></script>
+    <script src="continuum.js"></script>
   </body>
 </html>
