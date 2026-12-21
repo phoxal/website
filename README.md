@@ -1,13 +1,14 @@
 # Phoxal website
 
-[phoxal.com](https://phoxal.com/) introduces Phoxal’s vision for robots that adapt to changing environments and improve through experience, with outdoor litter collection as its first application.
-Investors and strategic partners are the primary audience.
-Developer workflows and downloads live on the [Studio product site](https://studio.phoxal.com/).
+[phoxal.com](https://phoxal.com/) introduces Phoxal’s vision for robots that learn throughout their lives.
+The five interactive slides explore that vision, followed by our research and publication plans.
+The page uses HTML, CSS and JavaScript with no build step or external runtime dependencies.
 
 ## Preview and hosting
 
 From the repository root, run `python3 -m http.server 8000` and open [the local homepage](http://localhost:8000/).
 Review desktop and mobile widths.
+Check the chapter buttons, arrow keys, pause control, reduced motion preference and [Research link](http://localhost:8000/#research).
 GitHub Pages serves the static files from `main` using the domain in [CNAME](CNAME).
 
 ## Visual identity
